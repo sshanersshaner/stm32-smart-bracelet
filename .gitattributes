@@ -1,0 +1,6 @@
+# Preserve original GBK firmware bytes and line endings.
+* -text
+*.md text eol=lf
+*.py text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
